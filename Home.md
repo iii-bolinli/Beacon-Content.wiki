@@ -1,1 +1,11 @@
-Welcome to the Beacon-Content wiki!
+本SDK的主要功能為：
+啟動一個背景執行服務取得使用者提供的 APP Key 所屬的所有 Beacon 資料列表，並自動掃描周遭是否有包含在此列表中的 Beacon，並透過 `ResultReceiver` 取得這些 Beacon 資料，之後更可使用這些資料查詢特定 Beacon 之推播資料。
+
+---
+
+1. SDK 檔案加入
+  1. Android Studio 加入 AAR 檔過程
+  2. Eclipse 加入相關檔案過程
+2. 程式說明
+3. 設定說明
+4. 功能說明
