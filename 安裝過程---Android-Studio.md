@@ -1,8 +1,8 @@
-[Android Studio](#android) 與 [Eclipse](#eclipse) 的安裝過程分別如下：
+Android Studio 的安裝過程分別如下：
 
 ***
 
-### [Android Studio](#android)
+### Android Studio
 
 1. 新增 Module
 
@@ -34,6 +34,3 @@
 
   ![](https://github.com/iii-bolinli/Beacon-Content/blob/v2.1/img/new_module_complete.png)
 
-***
-
-### [Eclipse](#eclipse)
