@@ -6,6 +6,9 @@
 1. SDK 檔案加入
   1. Android Studio 加入 AAR 檔過程
   2. Eclipse 加入相關檔案過程
-2. 程式說明
-3. 設定說明
-4. 功能說明
+2. 專案設定
+  1. Android Studio
+  2. Eclipse
+3. 程式說明
+4. 設定說明
+5. 功能說明
