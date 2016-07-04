@@ -30,3 +30,7 @@
 
   ![](https://github.com/iii-bolinli/Beacon-Content/blob/v2.1/img/new_module_complete.png)
 
+> 下一步 [Android Studio 專案設定](https://github.com/iii-bolinli/Beacon-Content/wiki/Android-Studio-%E5%B0%88%E6%A1%88%E8%A8%AD%E5%AE%9A)
+
+
+***
