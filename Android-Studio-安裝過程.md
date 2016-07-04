@@ -1,7 +1,3 @@
-Android Studio 的安裝過程分別如下：
-
-***
-
 ### Android Studio
 
 1. 新增 Module
