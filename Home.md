@@ -1,3 +1,5 @@
+# 此為 2.7 版說明文件
+
 本SDK的主要功能為：
 
 啟動一個背景執行服務取得使用者提供的 APP Key 所屬的所有 Beacon 資料列表，並自動掃描周遭是否有包含在此列表中的 Beacon，最後透過 `BroadcastReceiver` 取得這些 Beacon 資料，之後更可使用這些資料查詢特定 Beacon 之推播資料。
